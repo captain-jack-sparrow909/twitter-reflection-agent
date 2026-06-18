@@ -15,7 +15,7 @@ reflection_prompt = ChatPromptTemplate.from_messages([
     MessagesPlaceholder(variable_name="messages")    # this is to have history 
 ])
 
-generation_prompt = ChatPromptTemplate.format_messages([
+generation_prompt = ChatPromptTemplate.from_messages([
     (
             "system",
             "You are a twitter techie influencer assistant tasked with writing excellent twitter posts."
